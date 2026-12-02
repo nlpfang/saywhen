@@ -67,22 +67,15 @@ The released data will contain no participant identifiers.
 
 ## Ethics
 
-TODO: one or two sentences on recruitment, informed consent, payment and ethics review, exactly as they applied to this study.
+TODO
 
 ## License
 
-TODO: choose a license for the materials and code (for example CC BY 4.0 for materials and MIT for code) and add a `LICENSE` file.
+TODO
 
 ## Citation
 
-```bibtex
-@unpublished{saywhen2027,
-  title  = {TODO: full title as submitted},
-  author = {TODO},
-  note   = {Submitted to CSCWD 2027},
-  year   = {2026}
-}
-```
+
 
 ## Contact
 
